@@ -1,0 +1,541 @@
+puzzle,source,n,algorithm,seed,solved,seconds,nodes,generations,evaluations,best_cost,restarts
+kenken9,own file,9,Backtracking,3,True,4.7595,12272,,,,
+kenken9,own file,9,Backtracking,2,True,4.7839,12272,,,,
+kenken9,own file,9,Backtracking,1,True,4.7927,12272,,,,
+kenken9,own file,9,Backtracking,0,True,4.8366,12272,,,,
+kenken9,own file,9,Backtracking,4,True,4.6463,12272,,,,
+kenken9,own file,9,Backtracking,7,True,4.5752,12272,,,,
+kenken9,own file,9,Backtracking,5,True,4.6493,12272,,,,
+kenken9,own file,9,Backtracking,6,True,4.6787,12272,,,,
+kenken9,own file,9,Backtracking,10,True,4.2775,12272,,,,
+kenken9,own file,9,Backtracking,9,True,4.3142,12272,,,,
+kenken9,own file,9,Backtracking,8,True,4.3337,12272,,,,
+kenken9,own file,9,Backtracking,11,True,4.3809,12272,,,,
+kenken9,own file,9,Backtracking,14,True,4.0242,12272,,,,
+kenken9,own file,9,Backtracking,12,True,4.0542,12272,,,,
+kenken9,own file,9,Backtracking,13,True,4.1483,12272,,,,
+kenken9,own file,9,Backtracking,15,True,4.1455,12272,,,,
+kenken9,own file,9,Backtracking,17,True,4.3913,12272,,,,
+kenken9,own file,9,Backtracking,16,True,4.4642,12272,,,,
+kenken9,own file,9,Backtracking,19,True,4.3148,12272,,,,
+kenken9,own file,9,Backtracking,18,True,4.4533,12272,,,,
+kenken9,own file,9,Backtracking,20,True,4.0888,12272,,,,
+kenken9,own file,9,Backtracking,21,True,4.0196,12272,,,,
+kenken9,own file,9,Backtracking,23,True,4.001,12272,,,,
+kenken9,own file,9,Backtracking,22,True,4.0522,12272,,,,
+kenken9,own file,9,Backtracking,24,True,4.1835,12272,,,,
+kenken9,own file,9,Backtracking,27,True,4.0937,12272,,,,
+kenken9,own file,9,Backtracking,26,True,4.1751,12272,,,,
+kenken9,own file,9,Backtracking,25,True,4.2662,12272,,,,
+kenken9,own file,9,Backtracking,28,True,4.0419,12272,,,,
+kenken9,own file,9,Backtracking,29,True,4.0776,12272,,,,
+kenken9,own file,9,GA,2,True,0.3403,,84,4082,0,0
+kenken9,own file,9,GA,0,True,13.1241,,3482,169086,0,38
+kenken9,own file,9,GA,5,True,7.4514,,1898,92254,0,22
+kenken9,own file,9,GA,1,True,23.869,,6356,308938,0,76
+kenken9,own file,9,GA,6,True,9.2996,,2470,120010,0,28
+kenken9,own file,9,GA,4,True,28.4135,,7546,367008,0,95
+kenken9,own file,9,GA,3,True,28.854,,7669,372612,0,89
+kenken9,own file,9,GA,10,True,5.902,,1603,77794,0,16
+kenken9,own file,9,GA,11,True,0.4694,,131,6388,0,1
+kenken9,own file,9,GA,12,True,3.167,,795,38660,0,9
+kenken9,own file,9,GA,7,True,19.3241,,5236,254778,0,68
+kenken9,own file,9,GA,14,True,38.598,,10644,517112,0,123
+kenken9,own file,9,GA,8,True,58.9123,,16170,785960,0,195
+kenken9,own file,9,GA,9,False,60.0016,,16638,808574,2,198
+kenken9,own file,9,GA,13,True,52.6935,,14765,717520,0,175
+kenken9,own file,9,GA,18,True,1.7979,,524,25452,0,5
+kenken9,own file,9,GA,17,True,15.7238,,4634,225232,0,55
+kenken9,own file,9,GA,20,True,9.6946,,2942,143016,0,35
+kenken9,own file,9,GA,16,True,35.8519,,10768,522914,0,120
+kenken9,own file,9,GA,19,True,33.0719,,10045,488060,0,117
+kenken9,own file,9,GA,23,True,3.5188,,1048,50954,0,12
+kenken9,own file,9,GA,21,True,15.4299,,4724,229452,0,53
+kenken9,own file,9,GA,25,True,3.1107,,928,45094,0,10
+kenken9,own file,9,GA,15,False,60.0027,,18193,883764,4,209
+kenken9,own file,9,GA,27,True,3.628,,843,40964,0,9
+kenken9,own file,9,GA,22,True,44.9157,,12275,596650,0,148
+kenken9,own file,9,GA,24,True,42.3117,,11040,536320,0,127
+kenken9,own file,9,MA,0,True,2.5681,,8,394092,0,0
+kenken9,own file,9,MA,1,True,2.5949,,9,423182,0,0
+kenken9,own file,9,MA,2,True,2.2331,,6,369530,0,0
+kenken9,own file,9,MA,3,True,3.0363,,8,436319,0,0
+kenken9,own file,9,MA,4,True,3.4595,,8,450331,0,0
+kenken9,own file,9,MA,5,True,2.3809,,5,334331,0,0
+kenken9,own file,9,GA,26,False,60.0016,,15998,777104,2,183
+kenken9,own file,9,MA,6,True,5.953,,23,891790,0,1
+kenken9,own file,9,MA,8,True,2.6056,,9,408847,0,0
+kenken9,own file,9,MA,7,True,6.0233,,22,939141,0,1
+kenken9,own file,9,MA,9,True,2.4032,,6,366829,0,0
+kenken9,own file,9,GA,28,True,59.5887,,16006,777638,0,186
+kenken9,own file,9,MA,11,True,2.6602,,6,349816,0,0
+kenken9,own file,9,MA,10,True,3.1056,,10,412970,0,0
+kenken9,own file,9,MA,12,True,2.7981,,7,419027,0,0
+kenken9,own file,9,MA,15,True,2.7932,,8,416209,0,0
+kenken9,own file,9,MA,13,True,5.6615,,18,856057,0,1
+kenken9,own file,9,MA,14,True,6.2832,,22,953637,0,1
+kenken9,own file,9,MA,16,True,2.8946,,9,442302,0,0
+kenken9,own file,9,MA,17,True,3.2459,,11,480120,0,0
+kenken9,own file,9,MA,18,True,2.841,,8,433333,0,0
+kenken9,own file,9,MA,19,True,2.3889,,6,362437,0,0
+kenken9,own file,9,MA,21,True,2.8912,,8,440462,0,0
+kenken9,own file,9,MA,22,True,2.6961,,8,418572,0,0
+kenken9,own file,9,MA,23,True,2.3985,,6,384458,0,0
+kenken9,own file,9,MA,20,True,5.6146,,19,860580,0,1
+kenken9,own file,9,MA,24,True,2.5352,,7,396769,0,0
+kenken9,own file,9,MA,26,True,2.4284,,7,376688,0,0
+kenken9,own file,9,MA,25,True,2.9094,,10,436737,0,0
+kenken9,own file,9,GA,29,True,54.81,,15149,735852,0,173
+gen9x9_1,generated,9,Backtracking,0,True,0.4659,1584,,,,
+kenken9,own file,9,MA,28,True,2.6013,,7,392030,0,0
+gen9x9_1,generated,9,Backtracking,1,True,0.4637,1584,,,,
+kenken9,own file,9,MA,29,True,2.5865,,6,379563,0,0
+gen9x9_1,generated,9,Backtracking,2,True,0.4686,1584,,,,
+gen9x9_1,generated,9,Backtracking,3,True,0.4984,1584,,,,
+gen9x9_1,generated,9,Backtracking,4,True,0.4561,1584,,,,
+gen9x9_1,generated,9,Backtracking,5,True,0.443,1584,,,,
+gen9x9_1,generated,9,Backtracking,6,True,0.4642,1584,,,,
+gen9x9_1,generated,9,Backtracking,7,True,0.5044,1584,,,,
+gen9x9_1,generated,9,Backtracking,8,True,0.5134,1584,,,,
+gen9x9_1,generated,9,Backtracking,9,True,0.499,1584,,,,
+gen9x9_1,generated,9,Backtracking,10,True,0.4433,1584,,,,
+gen9x9_1,generated,9,Backtracking,11,True,0.4488,1584,,,,
+gen9x9_1,generated,9,Backtracking,12,True,0.4602,1584,,,,
+kenken9,own file,9,MA,27,True,6.1175,,24,925091,0,1
+gen9x9_1,generated,9,Backtracking,13,True,0.4746,1584,,,,
+gen9x9_1,generated,9,Backtracking,14,True,0.4824,1584,,,,
+gen9x9_1,generated,9,Backtracking,15,True,0.4479,1584,,,,
+gen9x9_1,generated,9,Backtracking,16,True,0.4388,1584,,,,
+gen9x9_1,generated,9,Backtracking,17,True,0.5052,1584,,,,
+gen9x9_1,generated,9,Backtracking,18,True,0.51,1584,,,,
+gen9x9_1,generated,9,Backtracking,19,True,0.5075,1584,,,,
+gen9x9_1,generated,9,Backtracking,20,True,0.5227,1584,,,,
+gen9x9_1,generated,9,Backtracking,21,True,0.4586,1584,,,,
+gen9x9_1,generated,9,Backtracking,22,True,0.4795,1584,,,,
+gen9x9_1,generated,9,Backtracking,23,True,0.4694,1584,,,,
+gen9x9_1,generated,9,Backtracking,24,True,0.4596,1584,,,,
+gen9x9_1,generated,9,Backtracking,25,True,0.4831,1584,,,,
+gen9x9_1,generated,9,Backtracking,26,True,0.4711,1584,,,,
+gen9x9_1,generated,9,Backtracking,27,True,0.5033,1584,,,,
+gen9x9_1,generated,9,Backtracking,28,True,0.4996,1584,,,,
+gen9x9_1,generated,9,Backtracking,29,True,0.4836,1584,,,,
+gen9x9_1,generated,9,GA,1,True,32.236,,9570,464610,0,104
+gen9x9_1,generated,9,GA,0,True,44.534,,13343,648014,0,150
+gen9x9_1,generated,9,GA,2,True,45.6636,,13611,660978,0,152
+gen9x9_1,generated,9,GA,3,True,56.0348,,16898,820304,0,183
+gen9x9_1,generated,9,GA,6,True,11.4311,,3565,173170,0,40
+gen9x9_1,generated,9,GA,4,False,60.0035,,18800,912800,4,207
+gen9x9_1,generated,9,GA,8,True,46.7739,,14949,726302,0,174
+gen9x9_1,generated,9,GA,5,False,60.0016,,18792,912416,2,207
+gen9x9_1,generated,9,GA,9,True,23.1094,,7217,350466,0,80
+gen9x9_1,generated,9,GA,7,False,60.0014,,18929,918892,4,205
+gen9x9_1,generated,9,GA,10,True,48.1648,,15563,755974,0,178
+gen9x9_1,generated,9,GA,11,False,60.0014,,19159,930282,4,212
+gen9x9_1,generated,9,GA,12,False,60.0025,,19235,933730,2,208
+gen9x9_1,generated,9,GA,13,False,60.0006,,18921,919108,4,217
+gen9x9_1,generated,9,GA,15,True,28.0539,,9080,441090,0,104
+gen9x9_1,generated,9,GA,16,True,25.1912,,8202,398146,0,88
+gen9x9_1,generated,9,GA,14,False,60.0011,,18980,921990,5,218
+gen9x9_1,generated,9,GA,17,False,60.0027,,18424,894602,2,204
+gen9x9_1,generated,9,GA,18,False,60.0022,,18327,890046,2,206
+gen9x9_1,generated,9,GA,19,False,60.0024,,17965,872820,2,209
+gen9x9_1,generated,9,GA,20,False,60.0021,,17893,869264,4,207
+gen9x9_1,generated,9,GA,24,True,23.4535,,6757,327986,0,72
+gen9x9_1,generated,9,GA,21,False,60.003,,17879,868442,4,204
+gen9x9_1,generated,9,GA,22,False,60.0028,,18313,888924,2,197
+gen9x9_1,generated,9,GA,23,False,60.0023,,18050,876550,4,202
+gen9x9_1,generated,9,GA,27,True,37.6798,,11382,552436,0,121
+gen9x9_1,generated,9,GA,25,False,60.002,,18274,887652,2,209
+gen9x9_1,generated,9,GA,26,False,60.0005,,18288,888024,4,203
+gen9x9_1,generated,9,GA,28,False,60.0049,,17997,874456,4,211
+gen9x9_1,generated,9,MA,2,True,2.8612,,7,492907,0,0
+gen9x9_1,generated,9,MA,0,True,37.351,,114,6428536,0,8
+gen9x9_1,generated,9,MA,1,True,51.2502,,152,8963728,0,12
+gen9x9_1,generated,9,GA,29,False,60.003,,18260,887080,4,211
+gen9x9_1,generated,9,MA,3,True,30.2656,,91,5286759,0,7
+gen9x9_1,generated,9,MA,4,True,23.1769,,68,4047733,0,5
+gen9x9_1,generated,9,MA,6,True,11.7002,,36,2082476,0,2
+gen9x9_1,generated,9,MA,8,True,6.4934,,17,1187374,0,1
+gen9x9_1,generated,9,MA,5,True,17.1092,,49,3062604,0,4
+gen9x9_1,generated,9,MA,7,True,14.6886,,43,2687047,0,3
+gen9x9_1,generated,9,MA,10,True,7.0558,,21,1325457,0,1
+gen9x9_1,generated,9,MA,9,True,8.4376,,29,1585874,0,1
+gen9x9_1,generated,9,MA,13,True,6.6764,,22,1274482,0,1
+gen9x9_1,generated,9,MA,12,True,10.7119,,36,2043671,0,2
+gen9x9_1,generated,9,MA,16,True,6.0277,,16,1110351,0,1
+gen9x9_1,generated,9,MA,15,True,11.6705,,35,2192585,0,2
+gen9x9_1,generated,9,MA,14,True,18.8057,,59,3559642,0,4
+gen9x9_1,generated,9,MA,18,True,3.4626,,10,642420,0,0
+gen9x9_1,generated,9,MA,19,True,6.7182,,19,1256526,0,1
+gen9x9_1,generated,9,MA,20,True,14.3523,,44,2697045,0,3
+gen9x9_1,generated,9,MA,11,True,49.4357,,152,9269068,0,13
+gen9x9_1,generated,9,MA,22,True,11.8173,,34,2079525,0,2
+gen9x9_1,generated,9,MA,23,True,7.2649,,19,1241544,0,1
+gen9x9_1,generated,9,MA,17,True,41.9241,,131,7559305,0,10
+gen9x9_1,generated,9,MA,21,True,40.4118,,122,7119321,0,9
+gen9x9_1,generated,9,MA,25,True,15.2932,,46,2619218,0,3
+gen9x9_1,generated,9,MA,26,True,12.9965,,39,2208805,0,2
+gen9x9_1,generated,9,MA,29,True,2.2711,,4,394182,0,0
+gen9x9_1,generated,9,MA,28,True,14.298,,38,2521971,0,3
+gen9x9_1,generated,9,MA,27,True,19.7093,,63,3464777,0,4
+gen9x9_1,generated,9,MA,24,True,46.3369,,135,8108744,0,10
+gen9x9_2,generated,9,Backtracking,0,True,55.0234,205442,,,,
+gen9x9_2,generated,9,Backtracking,1,True,54.2936,205442,,,,
+gen9x9_2,generated,9,Backtracking,2,True,54.8288,205442,,,,
+gen9x9_2,generated,9,Backtracking,3,True,54.9162,205442,,,,
+gen9x9_2,generated,9,Backtracking,4,True,54.5654,205442,,,,
+gen9x9_2,generated,9,Backtracking,5,True,56.2053,205442,,,,
+gen9x9_2,generated,9,Backtracking,6,True,56.1315,205442,,,,
+gen9x9_2,generated,9,Backtracking,7,True,56.2006,205442,,,,
+gen9x9_2,generated,9,Backtracking,8,True,56.5611,205442,,,,
+gen9x9_2,generated,9,Backtracking,9,True,54.8551,205442,,,,
+gen9x9_2,generated,9,Backtracking,10,True,54.6947,205442,,,,
+gen9x9_2,generated,9,Backtracking,11,True,55.3986,205442,,,,
+gen9x9_2,generated,9,Backtracking,12,True,54.7525,205442,,,,
+gen9x9_2,generated,9,Backtracking,13,True,54.898,205442,,,,
+gen9x9_2,generated,9,Backtracking,14,True,55.0551,205442,,,,
+gen9x9_2,generated,9,Backtracking,15,True,53.9282,205442,,,,
+gen9x9_2,generated,9,Backtracking,16,True,55.922,205442,,,,
+gen9x9_2,generated,9,Backtracking,17,True,55.3732,205442,,,,
+gen9x9_2,generated,9,Backtracking,18,True,55.4855,205442,,,,
+gen9x9_2,generated,9,Backtracking,19,True,55.6852,205442,,,,
+gen9x9_2,generated,9,Backtracking,20,True,53.9812,205442,,,,
+gen9x9_2,generated,9,Backtracking,21,True,53.8461,205442,,,,
+gen9x9_2,generated,9,Backtracking,22,True,53.7109,205442,,,,
+gen9x9_2,generated,9,Backtracking,23,True,53.726,205442,,,,
+gen9x9_2,generated,9,Backtracking,24,True,54.4138,205442,,,,
+gen9x9_2,generated,9,Backtracking,25,True,53.3689,205442,,,,
+gen9x9_2,generated,9,Backtracking,26,True,53.4474,205442,,,,
+gen9x9_2,generated,9,Backtracking,27,True,53.6773,205442,,,,
+gen9x9_2,generated,9,Backtracking,28,True,53.5697,205442,,,,
+gen9x9_2,generated,9,Backtracking,29,True,53.9855,205442,,,,
+gen9x9_2,generated,9,GA,0,False,60.0015,,18846,914208,6,191
+gen9x9_2,generated,9,GA,3,True,16.2987,,4840,234970,0,52
+gen9x9_2,generated,9,GA,1,False,60.0015,,18447,895056,4,191
+gen9x9_2,generated,9,GA,2,False,60.0007,,18401,892798,5,190
+gen9x9_2,generated,9,GA,4,False,60.0005,,19275,935100,5,197
+gen9x9_2,generated,9,GA,5,True,55.2506,,17792,863166,0,182
+gen9x9_2,generated,9,GA,6,False,60.0001,,19406,941938,6,208
+gen9x9_2,generated,9,GA,9,True,41.2272,,13073,634454,0,138
+gen9x9_2,generated,9,GA,7,False,60.0066,,19571,949608,4,203
+gen9x9_2,generated,9,GA,8,False,60.0027,,18794,911762,5,192
+gen9x9_2,generated,9,GA,10,False,60.002,,18900,917250,5,200
+gen9x9_2,generated,9,GA,11,True,54.5988,,16948,822304,0,175
+gen9x9_2,generated,9,GA,12,False,60.0007,,18751,909948,5,197
+gen9x9_2,generated,9,GA,13,False,60.0005,,18957,919836,5,197
+gen9x9_2,generated,9,GA,14,False,60.0002,,18835,913680,5,191
+gen9x9_2,generated,9,GA,15,False,60.003,,18537,899226,5,188
+gen9x9_2,generated,9,GA,16,False,60.0013,,18572,901256,4,195
+gen9x9_2,generated,9,GA,17,False,60.003,,18605,902690,4,192
+gen9x9_2,generated,9,GA,18,False,60.0034,,18875,915700,4,193
+gen9x9_2,generated,9,GA,19,True,41.3748,,12651,613798,0,130
+gen9x9_2,generated,9,GA,20,False,60.001,,18636,904328,4,195
+gen9x9_2,generated,9,GA,21,False,60.0011,,18835,914030,5,198
+gen9x9_2,generated,9,GA,22,False,60.0023,,18743,909514,5,196
+gen9x9_2,generated,9,GA,23,False,60.0019,,18857,915086,4,198
+gen9x9_2,generated,9,GA,24,False,60.0017,,18506,897788,5,189
+gen9x9_2,generated,9,GA,25,False,60.0004,,18409,892732,5,181
+gen9x9_2,generated,9,GA,26,False,60.0022,,18198,882954,6,188
+gen9x9_2,generated,9,MA,0,True,5.5806,,12,993271,0,0
+gen9x9_2,generated,9,GA,27,False,60.0014,,18335,889630,3,190
+gen9x9_2,generated,9,MA,1,True,5.3597,,12,957911,0,0
+gen9x9_2,generated,9,MA,2,True,5.9731,,13,992823,0,0
+gen9x9_2,generated,9,MA,3,True,5.6502,,12,911812,0,0
+gen9x9_2,generated,9,MA,4,True,16.4902,,43,2860530,0,2
+gen9x9_2,generated,9,GA,28,False,60.0019,,17754,861742,5,190
+gen9x9_2,generated,9,MA,6,True,11.7925,,24,2050924,0,1
+gen9x9_2,generated,9,MA,5,True,29.042,,63,5116310,0,4
+gen9x9_2,generated,9,MA,8,True,6.5553,,13,1098309,0,0
+gen9x9_2,generated,9,MA,9,True,6.2399,,14,1000405,0,0
+gen9x9_2,generated,9,GA,29,False,60.0032,,17424,845302,5,178
+gen9x9_2,generated,9,MA,7,True,25.784,,63,4349054,0,3
+gen9x9_2,generated,9,MA,10,True,11.8259,,26,1935691,0,1
+gen9x9_2,generated,9,MA,14,True,11.9516,,32,2098029,0,1
+gen9x9_2,generated,9,MA,11,True,23.3419,,54,4013308,0,3
+gen9x9_2,generated,9,MA,12,True,24.8929,,56,4301723,0,3
+gen9x9_2,generated,9,MA,16,True,4.8538,,9,837363,0,0
+gen9x9_2,generated,9,MA,15,True,6.4058,,14,1121196,0,0
+gen9x9_2,generated,9,MA,17,True,6.7897,,14,1132157,0,0
+gen9x9_2,generated,9,MA,18,True,8.0228,,16,1398617,0,0
+gen9x9_2,generated,9,MA,20,True,5.5522,,11,981297,0,0
+gen9x9_2,generated,9,MA,19,True,11.5213,,21,2009750,0,1
+gen9x9_2,generated,9,MA,13,True,33.33,,78,5762568,0,5
+gen9x9_2,generated,9,MA,24,True,4.9577,,10,893958,0,0
+gen9x9_2,generated,9,MA,21,True,9.8467,,23,1808270,0,1
+gen9x9_2,generated,9,MA,25,True,5.1595,,13,922121,0,0
+gen9x9_2,generated,9,MA,23,True,29.3875,,67,5455303,0,4
+gen9x9_2,generated,9,MA,22,True,34.4021,,87,6321580,0,5
+gen9x9_2,generated,9,MA,29,True,5.0453,,11,930254,0,0
+gen9x9_3,generated,9,Backtracking,0,True,1.7336,6687,,,,
+gen9x9_3,generated,9,Backtracking,1,True,1.7197,6687,,,,
+gen9x9_2,generated,9,MA,27,True,30.5326,,77,5647598,0,4
+gen9x9_3,generated,9,Backtracking,2,True,1.7927,6687,,,,
+gen9x9_3,generated,9,Backtracking,3,True,1.7211,6687,,,,
+gen9x9_3,generated,9,Backtracking,4,True,1.7287,6687,,,,
+gen9x9_3,generated,9,Backtracking,5,True,1.6833,6687,,,,
+gen9x9_3,generated,9,Backtracking,6,True,1.7359,6687,,,,
+gen9x9_3,generated,9,Backtracking,7,True,1.9133,6687,,,,
+gen9x9_3,generated,9,Backtracking,8,True,1.8102,6687,,,,
+gen9x9_2,generated,9,MA,26,True,41.2673,,111,7636369,0,6
+gen9x9_3,generated,9,Backtracking,9,True,1.7531,6687,,,,
+gen9x9_3,generated,9,Backtracking,10,True,1.7632,6687,,,,
+gen9x9_3,generated,9,Backtracking,11,True,1.734,6687,,,,
+gen9x9_3,generated,9,Backtracking,12,True,1.7238,6687,,,,
+gen9x9_3,generated,9,Backtracking,13,True,1.7715,6687,,,,
+gen9x9_3,generated,9,Backtracking,14,True,1.7521,6687,,,,
+gen9x9_3,generated,9,Backtracking,15,True,1.7203,6687,,,,
+gen9x9_3,generated,9,Backtracking,16,True,1.8023,6687,,,,
+gen9x9_3,generated,9,Backtracking,17,True,1.7881,6687,,,,
+gen9x9_3,generated,9,Backtracking,18,True,1.9565,6687,,,,
+gen9x9_3,generated,9,Backtracking,19,True,1.9859,6687,,,,
+gen9x9_3,generated,9,Backtracking,20,True,1.9898,6687,,,,
+gen9x9_3,generated,9,Backtracking,21,True,1.9617,6687,,,,
+gen9x9_2,generated,9,MA,28,True,27.0708,,69,4977360,0,4
+gen9x9_3,generated,9,Backtracking,22,True,1.9297,6687,,,,
+gen9x9_3,generated,9,Backtracking,23,True,1.9718,6687,,,,
+gen9x9_3,generated,9,Backtracking,24,True,2.0422,6687,,,,
+gen9x9_3,generated,9,Backtracking,25,True,2.0115,6687,,,,
+gen9x9_3,generated,9,Backtracking,26,True,1.9873,6687,,,,
+gen9x9_3,generated,9,Backtracking,27,True,1.9521,6687,,,,
+gen9x9_3,generated,9,Backtracking,28,True,1.7357,6687,,,,
+gen9x9_3,generated,9,Backtracking,29,True,1.7405,6687,,,,
+gen9x9_3,generated,9,GA,2,True,17.6588,,5423,263404,0,61
+gen9x9_3,generated,9,GA,0,True,20.5162,,6399,310702,0,70
+gen9x9_3,generated,9,GA,1,True,24.6591,,7622,370206,0,86
+gen9x9_3,generated,9,GA,3,True,29.0179,,8877,430896,0,95
+gen9x9_3,generated,9,GA,6,True,46.679,,14152,687496,0,163
+gen9x9_3,generated,9,GA,7,True,44.1665,,13369,649362,0,152
+gen9x9_3,generated,9,GA,4,False,60.0011,,18137,881176,2,211
+gen9x9_3,generated,9,GA,5,False,60.0018,,18240,885720,2,203
+gen9x9_3,generated,9,GA,9,True,9.2191,,2755,133740,0,29
+gen9x9_3,generated,9,GA,10,True,5.555,,1661,80728,0,19
+gen9x9_3,generated,9,GA,11,True,5.0258,,1549,75152,0,15
+gen9x9_3,generated,9,GA,14,True,0.3463,,104,5042,0,0
+gen9x9_3,generated,9,GA,12,True,17.9277,,5588,271374,0,62
+gen9x9_3,generated,9,GA,13,True,22.866,,7066,343068,0,77
+gen9x9_3,generated,9,GA,16,True,16.095,,4786,232278,0,50
+gen9x9_3,generated,9,GA,8,False,60.0011,,18091,878618,4,204
+gen9x9_3,generated,9,GA,15,False,60.0015,,18158,881834,4,204
+gen9x9_3,generated,9,GA,17,True,47.1549,,14075,683700,0,161
+gen9x9_3,generated,9,GA,21,True,3.3979,,1055,51240,0,11
+gen9x9_3,generated,9,GA,18,False,60.0006,,17750,862350,2,206
+gen9x9_3,generated,9,GA,23,True,0.9962,,303,14694,0,2
+gen9x9_3,generated,9,GA,24,True,3.0924,,909,44182,0,10
+gen9x9_3,generated,9,GA,22,True,24.3858,,7250,352400,0,87
+gen9x9_3,generated,9,GA,25,True,2.5401,,765,37120,0,7
+gen9x9_3,generated,9,GA,26,True,4.3029,,1255,60990,0,14
+gen9x9_3,generated,9,GA,28,True,1.2885,,364,17772,0,5
+gen9x9_3,generated,9,GA,19,False,60.0018,,18094,879112,2,211
+gen9x9_3,generated,9,MA,0,True,3.0118,,6,478389,0,0
+gen9x9_3,generated,9,GA,27,True,14.1394,,4071,197808,0,47
+gen9x9_3,generated,9,MA,2,True,4.0537,,12,698764,0,0
+gen9x9_3,generated,9,GA,20,False,60.0001,,17807,864886,4,202
+gen9x9_3,generated,9,MA,3,True,3.8,,10,639665,0,0
+gen9x9_3,generated,9,MA,4,True,3.6012,,8,617225,0,0
+gen9x9_3,generated,9,MA,5,True,3.0509,,7,495315,0,0
+gen9x9_3,generated,9,MA,1,True,16.0738,,48,2635532,0,3
+gen9x9_3,generated,9,MA,7,True,3.0897,,6,510744,0,0
+gen9x9_3,generated,9,MA,6,True,3.4555,,8,585816,0,0
+gen9x9_3,generated,9,MA,9,True,3.3858,,10,555553,0,0
+gen9x9_3,generated,9,MA,8,True,8.1985,,25,1347035,0,1
+gen9x9_3,generated,9,MA,10,True,7.5812,,23,1267606,0,1
+gen9x9_3,generated,9,MA,11,True,8.0153,,22,1310314,0,1
+gen9x9_3,generated,9,MA,12,True,7.0101,,21,1178959,0,1
+gen9x9_3,generated,9,MA,13,True,7.5157,,21,1230520,0,1
+gen9x9_3,generated,9,MA,15,True,3.9265,,9,638863,0,0
+gen9x9_3,generated,9,MA,16,True,3.2764,,8,536512,0,0
+gen9x9_3,generated,9,MA,17,True,3.6632,,9,628383,0,0
+gen9x9_3,generated,9,MA,14,True,13.9594,,40,2364860,0,3
+gen9x9_3,generated,9,MA,18,True,7.9902,,22,1364321,0,1
+gen9x9_3,generated,9,MA,19,True,7.7008,,24,1343342,0,1
+gen9x9_3,generated,9,MA,21,True,3.7157,,10,582207,0,0
+gen9x9_3,generated,9,MA,22,True,3.5712,,9,601758,0,0
+gen9x9_3,generated,9,MA,20,True,7.1145,,23,1197380,0,1
+gen9x9_3,generated,9,GA,29,False,60.0034,,17334,841832,4,195
+gen9x9_3,generated,9,MA,24,True,3.4389,,10,538669,0,0
+gen9x9_3,generated,9,MA,27,True,3.194,,8,530492,0,0
+gen9x9_3,generated,9,MA,23,True,8.5263,,23,1417916,0,1
+gen9x9_3,generated,9,MA,25,True,7.1101,,21,1185545,0,1
+gen9x9_4,generated,9,Backtracking,0,True,0.063,229,,,,
+gen9x9_4,generated,9,Backtracking,1,True,0.0628,229,,,,
+gen9x9_4,generated,9,Backtracking,2,True,0.0735,229,,,,
+gen9x9_4,generated,9,Backtracking,3,True,0.0594,229,,,,
+gen9x9_4,generated,9,Backtracking,4,True,0.0586,229,,,,
+gen9x9_4,generated,9,Backtracking,5,True,0.0613,229,,,,
+gen9x9_4,generated,9,Backtracking,6,True,0.0618,229,,,,
+gen9x9_4,generated,9,Backtracking,7,True,0.0622,229,,,,
+gen9x9_4,generated,9,Backtracking,8,True,0.0613,229,,,,
+gen9x9_4,generated,9,Backtracking,9,True,0.0716,229,,,,
+gen9x9_4,generated,9,Backtracking,10,True,0.0918,229,,,,
+gen9x9_4,generated,9,Backtracking,11,True,0.0637,229,,,,
+gen9x9_4,generated,9,Backtracking,12,True,0.0653,229,,,,
+gen9x9_4,generated,9,Backtracking,13,True,0.059,229,,,,
+gen9x9_4,generated,9,Backtracking,14,True,0.0649,229,,,,
+gen9x9_4,generated,9,Backtracking,15,True,0.0883,229,,,,
+gen9x9_4,generated,9,Backtracking,16,True,0.0691,229,,,,
+gen9x9_4,generated,9,Backtracking,17,True,0.0832,229,,,,
+gen9x9_4,generated,9,Backtracking,18,True,0.0664,229,,,,
+gen9x9_4,generated,9,Backtracking,19,True,0.06,229,,,,
+gen9x9_4,generated,9,Backtracking,20,True,0.0687,229,,,,
+gen9x9_4,generated,9,Backtracking,21,True,0.0826,229,,,,
+gen9x9_4,generated,9,Backtracking,22,True,0.0685,229,,,,
+gen9x9_4,generated,9,Backtracking,23,True,0.0738,229,,,,
+gen9x9_4,generated,9,Backtracking,24,True,0.0589,229,,,,
+gen9x9_4,generated,9,Backtracking,25,True,0.0618,229,,,,
+gen9x9_4,generated,9,Backtracking,26,True,0.0545,229,,,,
+gen9x9_3,generated,9,MA,28,True,3.0685,,7,500053,0,0
+gen9x9_4,generated,9,Backtracking,27,True,0.0647,229,,,,
+gen9x9_4,generated,9,Backtracking,28,True,0.0536,229,,,,
+gen9x9_4,generated,9,Backtracking,29,True,0.0551,229,,,,
+gen9x9_4,generated,9,GA,0,True,0.0206,,0,50,0,0
+gen9x9_4,generated,9,GA,1,True,0.0263,,0,50,0,0
+gen9x9_4,generated,9,GA,2,True,0.0345,,0,50,0,0
+gen9x9_4,generated,9,GA,3,True,0.0194,,0,50,0,0
+gen9x9_4,generated,9,GA,4,True,0.0201,,0,50,0,0
+gen9x9_4,generated,9,GA,5,True,0.0188,,0,50,0,0
+gen9x9_4,generated,9,GA,7,True,0.0184,,0,50,0,0
+gen9x9_4,generated,9,GA,6,True,0.0196,,0,50,0,0
+gen9x9_4,generated,9,GA,8,True,0.0217,,0,50,0,0
+gen9x9_4,generated,9,GA,9,True,0.0216,,0,50,0,0
+gen9x9_4,generated,9,GA,11,True,0.0221,,0,50,0,0
+gen9x9_4,generated,9,GA,10,True,0.0239,,0,50,0,0
+gen9x9_4,generated,9,GA,12,True,0.0194,,0,50,0,0
+gen9x9_4,generated,9,GA,13,True,0.0194,,0,50,0,0
+gen9x9_4,generated,9,GA,14,True,0.0185,,0,50,0,0
+gen9x9_4,generated,9,GA,15,True,0.021,,0,50,0,0
+gen9x9_4,generated,9,GA,16,True,0.0217,,0,50,0,0
+gen9x9_4,generated,9,GA,17,True,0.0189,,0,50,0,0
+gen9x9_4,generated,9,GA,18,True,0.0187,,0,50,0,0
+gen9x9_4,generated,9,GA,19,True,0.0188,,0,50,0,0
+gen9x9_4,generated,9,GA,20,True,0.0194,,0,50,0,0
+gen9x9_4,generated,9,GA,21,True,0.0233,,0,50,0,0
+gen9x9_4,generated,9,GA,22,True,0.0228,,0,50,0,0
+gen9x9_4,generated,9,GA,23,True,0.0251,,0,50,0,0
+gen9x9_4,generated,9,GA,24,True,0.022,,0,50,0,0
+gen9x9_4,generated,9,GA,25,True,0.0212,,0,50,0,0
+gen9x9_4,generated,9,GA,26,True,0.0173,,0,50,0,0
+gen9x9_4,generated,9,GA,27,True,0.0188,,0,50,0,0
+gen9x9_4,generated,9,GA,28,True,0.0231,,0,50,0,0
+gen9x9_4,generated,9,GA,29,True,0.0249,,0,50,0,0
+gen9x9_4,generated,9,MA,0,True,0.0407,,0,200,0,0
+gen9x9_4,generated,9,MA,1,True,0.0367,,0,200,0,0
+gen9x9_4,generated,9,MA,2,True,0.0378,,0,200,0,0
+gen9x9_4,generated,9,MA,3,True,0.0341,,0,200,0,0
+gen9x9_4,generated,9,MA,4,True,0.0339,,0,200,0,0
+gen9x9_4,generated,9,MA,5,True,0.0364,,0,200,0,0
+gen9x9_4,generated,9,MA,6,True,0.0385,,0,200,0,0
+gen9x9_4,generated,9,MA,7,True,0.0382,,0,200,0,0
+gen9x9_4,generated,9,MA,8,True,0.0372,,0,200,0,0
+gen9x9_4,generated,9,MA,9,True,0.0452,,0,200,0,0
+gen9x9_4,generated,9,MA,10,True,0.045,,0,200,0,0
+gen9x9_4,generated,9,MA,11,True,0.0407,,0,200,0,0
+gen9x9_4,generated,9,MA,12,True,0.0377,,0,200,0,0
+gen9x9_4,generated,9,MA,13,True,0.0384,,0,200,0,0
+gen9x9_3,generated,9,MA,26,True,7.0154,,22,1187449,0,1
+gen9x9_4,generated,9,MA,14,True,0.0409,,0,200,0,0
+gen9x9_3,generated,9,MA,29,True,3.3736,,9,593781,0,0
+gen9x9_4,generated,9,MA,16,True,0.0367,,0,200,0,0
+gen9x9_4,generated,9,MA,15,True,0.0446,,0,200,0,0
+gen9x9_4,generated,9,MA,17,True,0.0394,,0,200,0,0
+gen9x9_4,generated,9,MA,18,True,0.0365,,0,200,0,0
+gen9x9_4,generated,9,MA,19,True,0.0436,,0,200,0,0
+gen9x9_4,generated,9,MA,20,True,0.0444,,0,200,0,0
+gen9x9_4,generated,9,MA,22,True,0.0416,,0,200,0,0
+gen9x9_4,generated,9,MA,21,True,0.0503,,0,200,0,0
+gen9x9_4,generated,9,MA,24,True,0.0367,,0,200,0,0
+gen9x9_4,generated,9,MA,23,True,0.0436,,0,200,0,0
+gen9x9_4,generated,9,MA,25,True,0.0369,,0,200,0,0
+gen9x9_4,generated,9,MA,26,True,0.0359,,0,200,0,0
+gen9x9_4,generated,9,MA,27,True,0.0362,,0,200,0,0
+gen9x9_4,generated,9,MA,28,True,0.0367,,0,200,0,0
+gen9x9_4,generated,9,MA,29,True,0.0396,,0,200,0,0
+gen9x9_5,generated,9,Backtracking,0,True,0.3244,1102,,,,
+gen9x9_5,generated,9,Backtracking,2,True,0.3209,1102,,,,
+gen9x9_5,generated,9,Backtracking,1,True,0.3526,1102,,,,
+gen9x9_5,generated,9,Backtracking,3,True,0.3416,1102,,,,
+gen9x9_5,generated,9,Backtracking,6,True,0.3354,1102,,,,
+gen9x9_5,generated,9,Backtracking,4,True,0.3687,1102,,,,
+gen9x9_5,generated,9,Backtracking,7,True,0.3219,1102,,,,
+gen9x9_5,generated,9,Backtracking,5,True,0.3784,1102,,,,
+gen9x9_5,generated,9,Backtracking,9,True,0.3276,1102,,,,
+gen9x9_5,generated,9,Backtracking,8,True,0.3438,1102,,,,
+gen9x9_5,generated,9,Backtracking,11,True,0.3427,1102,,,,
+gen9x9_5,generated,9,Backtracking,10,True,0.3531,1102,,,,
+gen9x9_5,generated,9,Backtracking,12,True,0.3779,1102,,,,
+gen9x9_5,generated,9,Backtracking,13,True,0.3846,1102,,,,
+gen9x9_5,generated,9,Backtracking,15,True,0.3718,1102,,,,
+gen9x9_5,generated,9,Backtracking,14,True,0.3889,1102,,,,
+gen9x9_5,generated,9,Backtracking,16,True,0.3463,1102,,,,
+gen9x9_5,generated,9,Backtracking,18,True,0.3512,1102,,,,
+gen9x9_5,generated,9,Backtracking,17,True,0.3584,1102,,,,
+gen9x9_5,generated,9,Backtracking,19,True,0.3464,1102,,,,
+gen9x9_5,generated,9,Backtracking,20,True,0.3724,1102,,,,
+gen9x9_5,generated,9,Backtracking,22,True,0.3648,1102,,,,
+gen9x9_5,generated,9,Backtracking,21,True,0.3723,1102,,,,
+gen9x9_5,generated,9,Backtracking,23,True,0.3656,1102,,,,
+gen9x9_5,generated,9,Backtracking,24,True,0.4333,1102,,,,
+gen9x9_5,generated,9,Backtracking,27,True,0.4108,1102,,,,
+gen9x9_5,generated,9,Backtracking,26,True,0.4262,1102,,,,
+gen9x9_5,generated,9,Backtracking,25,True,0.4406,1102,,,,
+gen9x9_5,generated,9,GA,0,True,0.0363,,0,50,0,0
+gen9x9_5,generated,9,GA,1,True,0.0412,,0,50,0,0
+gen9x9_5,generated,9,GA,2,True,0.043,,0,50,0,0
+gen9x9_5,generated,9,GA,3,True,0.0424,,0,50,0,0
+gen9x9_5,generated,9,GA,4,True,0.0356,,0,50,0,0
+gen9x9_5,generated,9,GA,5,True,0.0379,,0,50,0,0
+gen9x9_5,generated,9,GA,6,True,0.0311,,0,50,0,0
+gen9x9_5,generated,9,GA,7,True,0.0273,,0,50,0,0
+gen9x9_5,generated,9,GA,8,True,0.0331,,0,50,0,0
+gen9x9_5,generated,9,GA,9,True,0.0339,,0,50,0,0
+gen9x9_5,generated,9,GA,10,True,0.0578,,0,50,0,0
+gen9x9_5,generated,9,GA,11,True,0.0612,,0,50,0,0
+gen9x9_5,generated,9,GA,12,True,0.0431,,0,50,0,0
+gen9x9_5,generated,9,GA,13,True,0.0378,,0,50,0,0
+gen9x9_5,generated,9,GA,14,True,0.0293,,0,50,0,0
+gen9x9_5,generated,9,GA,15,True,0.0301,,0,50,0,0
+gen9x9_5,generated,9,GA,16,True,0.0363,,0,50,0,0
+gen9x9_5,generated,9,GA,17,True,0.04,,0,50,0,0
+gen9x9_5,generated,9,Backtracking,29,True,0.3873,1102,,,,
+gen9x9_5,generated,9,Backtracking,28,True,0.4033,1102,,,,
+gen9x9_5,generated,9,GA,18,True,0.0397,,0,50,0,0
+gen9x9_5,generated,9,GA,19,True,0.0341,,0,50,0,0
+gen9x9_5,generated,9,GA,20,True,0.0297,,0,50,0,0
+gen9x9_5,generated,9,GA,21,True,0.0294,,0,50,0,0
+gen9x9_5,generated,9,GA,22,True,0.0302,,0,50,0,0
+gen9x9_5,generated,9,GA,23,True,0.0333,,0,50,0,0
+gen9x9_5,generated,9,GA,24,True,0.0285,,0,50,0,0
+gen9x9_5,generated,9,GA,25,True,0.029,,0,50,0,0
+gen9x9_5,generated,9,GA,26,True,0.0313,,0,50,0,0
+gen9x9_5,generated,9,GA,27,True,0.0307,,0,50,0,0
+gen9x9_5,generated,9,GA,28,True,0.0319,,0,50,0,0
+gen9x9_5,generated,9,GA,29,True,0.0314,,0,50,0,0
+gen9x9_5,generated,9,MA,0,True,0.053,,0,200,0,0
+gen9x9_5,generated,9,MA,1,True,0.0526,,0,200,0,0
+gen9x9_5,generated,9,MA,2,True,0.0499,,0,200,0,0
+gen9x9_5,generated,9,MA,3,True,0.0495,,0,200,0,0
+gen9x9_5,generated,9,MA,4,True,0.0493,,0,200,0,0
+gen9x9_5,generated,9,MA,6,True,0.054,,0,200,0,0
+gen9x9_5,generated,9,MA,5,True,0.0579,,0,200,0,0
+gen9x9_5,generated,9,MA,7,True,0.0556,,0,200,0,0
+gen9x9_5,generated,9,MA,8,True,0.0614,,0,200,0,0
+gen9x9_5,generated,9,MA,9,True,0.0614,,0,200,0,0
+gen9x9_5,generated,9,MA,10,True,0.0624,,0,200,0,0
+gen9x9_5,generated,9,MA,11,True,0.0649,,0,200,0,0
+gen9x9_5,generated,9,MA,12,True,0.0599,,0,200,0,0
+gen9x9_5,generated,9,MA,13,True,0.0591,,0,200,0,0
+gen9x9_5,generated,9,MA,14,True,0.0602,,0,200,0,0
+gen9x9_5,generated,9,MA,15,True,0.0597,,0,200,0,0
+gen9x9_5,generated,9,MA,16,True,0.06,,0,200,0,0
+gen9x9_5,generated,9,MA,17,True,0.0593,,0,200,0,0
+gen9x9_5,generated,9,MA,18,True,0.0608,,0,200,0,0
+gen9x9_5,generated,9,MA,19,True,0.0595,,0,200,0,0
+gen9x9_5,generated,9,MA,20,True,0.0579,,0,200,0,0
+gen9x9_5,generated,9,MA,21,True,0.0593,,0,200,0,0
+gen9x9_5,generated,9,MA,22,True,0.0604,,0,200,0,0
+gen9x9_5,generated,9,MA,23,True,0.0614,,0,200,0,0
+gen9x9_5,generated,9,MA,24,True,0.0597,,0,200,0,0
+gen9x9_5,generated,9,MA,25,True,0.06,,0,200,0,0
+gen9x9_5,generated,9,MA,26,True,0.0604,,0,200,0,0
+gen9x9_5,generated,9,MA,27,True,0.0601,,0,200,0,0
+gen9x9_5,generated,9,MA,28,True,0.0602,,0,200,0,0
+gen9x9_5,generated,9,MA,29,True,0.0615,,0,200,0,0

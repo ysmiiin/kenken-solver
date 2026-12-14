@@ -1,0 +1,220 @@
+PASS  mean of 1, 2, 3
+PASS  standard deviation of 2, 4, 4, 4, 5, 5, 7, 9
+PASS  standard deviation of one value
+PASS  summary: success rate
+PASS  summary: mean evaluations
+PASS  summary: no nodes for the GA
+PASS  summary: best cost of the failed run
+Making the generated puzzles ...
+43 puzzles, 30 runs per algorithm each
+  50 of 3870 runs done
+  100 of 3870 runs done
+  150 of 3870 runs done
+  200 of 3870 runs done
+  250 of 3870 runs done
+  300 of 3870 runs done
+  350 of 3870 runs done
+  400 of 3870 runs done
+  450 of 3870 runs done
+  500 of 3870 runs done
+  550 of 3870 runs done
+  600 of 3870 runs done
+  650 of 3870 runs done
+  700 of 3870 runs done
+  750 of 3870 runs done
+  800 of 3870 runs done
+  850 of 3870 runs done
+  900 of 3870 runs done
+  950 of 3870 runs done
+  1000 of 3870 runs done
+  1050 of 3870 runs done
+  1100 of 3870 runs done
+  1150 of 3870 runs done
+  1200 of 3870 runs done
+  1250 of 3870 runs done
+  1300 of 3870 runs done
+  1350 of 3870 runs done
+  1400 of 3870 runs done
+  1450 of 3870 runs done
+  1500 of 3870 runs done
+  1550 of 3870 runs done
+  1600 of 3870 runs done
+  1650 of 3870 runs done
+  1700 of 3870 runs done
+  1750 of 3870 runs done
+  1800 of 3870 runs done
+  1850 of 3870 runs done
+  1900 of 3870 runs done
+  1950 of 3870 runs done
+  2000 of 3870 runs done
+  2050 of 3870 runs done
+  2100 of 3870 runs done
+  2150 of 3870 runs done
+  2200 of 3870 runs done
+  2250 of 3870 runs done
+  2300 of 3870 runs done
+  2350 of 3870 runs done
+  2400 of 3870 runs done
+  2450 of 3870 runs done
+  2500 of 3870 runs done
+  2550 of 3870 runs done
+  2600 of 3870 runs done
+  2650 of 3870 runs done
+  2700 of 3870 runs done
+  2750 of 3870 runs done
+  2800 of 3870 runs done
+  2850 of 3870 runs done
+  2900 of 3870 runs done
+  2950 of 3870 runs done
+  3000 of 3870 runs done
+  3050 of 3870 runs done
+  3100 of 3870 runs done
+  3150 of 3870 runs done
+  3200 of 3870 runs done
+  3250 of 3870 runs done
+  3300 of 3870 runs done
+  3350 of 3870 runs done
+  3400 of 3870 runs done
+  3450 of 3870 runs done
+  3500 of 3870 runs done
+  3550 of 3870 runs done
+  3600 of 3870 runs done
+  3650 of 3870 runs done
+  3700 of 3870 runs done
+  3750 of 3870 runs done
+  3800 of 3870 runs done
+  3850 of 3870 runs done
+  3870 of 3870 runs done
+
+puzzle        algorithm      success         time (s)       nodes  generations  evaluations
+kenken3       Backtracking      100%   0.000 +- 0.000        10.0                          
+kenken3       GA                100%   0.002 +- 0.001                      0.0         50.0
+kenken3       MA                100%   0.009 +- 0.003                      0.0        200.0
+kenken4a      Backtracking      100%   0.001 +- 0.000        28.0                          
+kenken4a      GA                100%   0.003 +- 0.001                      0.0         50.0
+kenken4a      MA                100%   0.010 +- 0.002                      0.0        200.0
+kenken4b      Backtracking      100%   0.001 +- 0.000        24.0                          
+kenken4b      GA                100%   0.003 +- 0.001                      0.0         50.0
+kenken4b      MA                100%   0.010 +- 0.002                      0.0        200.0
+kenken5       Backtracking      100%   0.003 +- 0.001        39.0                          
+kenken5       GA                100%   0.016 +- 0.006                      2.5        171.6
+kenken5       MA                100%   0.092 +- 0.019                      1.0       6185.2
+kenken6       Backtracking      100%   0.013 +- 0.002        78.0                          
+kenken6       GA                100%   0.015 +- 0.003                      0.0         50.0
+kenken6       MA                100%   0.034 +- 0.004                      0.0        200.0
+kenken7       Backtracking      100%   0.053 +- 0.007       142.0                          
+kenken7       GA                100%   3.474 +- 3.175                    584.4      28472.9
+kenken7       MA                100%   2.211 +- 0.212                      3.5     181762.6
+kenken8       Backtracking      100%   0.068 +- 0.009       159.0                          
+kenken8       GA                100%   0.483 +- 0.347                     67.4       3306.9
+kenken8       MA                100%   1.897 +- 0.195                      2.9     141071.2
+kenken9       Backtracking      100%   9.123 +- 0.759     12272.0                          
+kenken9       GA                 53% 39.698 +- 23.386                   4294.9     208691.9
+kenken9       MA                100%   8.429 +- 3.383                     10.4     505041.7
+gen3x3_1      Backtracking      100%   0.000 +- 0.000        10.0                          
+gen3x3_1      GA                100%   0.002 +- 0.000                      0.0         50.0
+gen3x3_1      MA                100%   0.010 +- 0.001                      0.0        200.0
+gen3x3_2      Backtracking      100%   0.000 +- 0.000        12.0                          
+gen3x3_2      GA                100%   0.003 +- 0.001                      0.0         50.0
+gen3x3_2      MA                100%   0.008 +- 0.001                      0.0        200.0
+gen3x3_3      Backtracking      100%   0.000 +- 0.000        10.0                          
+gen3x3_3      GA                100%   0.003 +- 0.001                      0.0         50.0
+gen3x3_3      MA                100%   0.011 +- 0.001                      0.0        200.0
+gen3x3_4      Backtracking      100%   0.000 +- 0.000        10.0                          
+gen3x3_4      GA                100%   0.003 +- 0.000                      0.0         50.0
+gen3x3_4      MA                100%   0.010 +- 0.001                      0.0        200.0
+gen3x3_5      Backtracking      100%   0.000 +- 0.000        10.0                          
+gen3x3_5      GA                100%   0.003 +- 0.001                      0.0         50.0
+gen3x3_5      MA                100%   0.011 +- 0.002                      0.0        200.0
+gen4x4_1      Backtracking      100%   0.001 +- 0.000        17.0                          
+gen4x4_1      GA                100%   0.005 +- 0.001                      0.0         50.0
+gen4x4_1      MA                100%   0.018 +- 0.002                      0.0        200.0
+gen4x4_2      Backtracking      100%   0.001 +- 0.000        17.0                          
+gen4x4_2      GA                100%   0.005 +- 0.001                      0.0         50.0
+gen4x4_2      MA                100%   0.018 +- 0.002                      0.0        200.0
+gen4x4_3      Backtracking      100%   0.002 +- 0.000        22.0                          
+gen4x4_3      GA                100%   0.005 +- 0.001                      0.0         50.0
+gen4x4_3      MA                100%   0.018 +- 0.003                      0.0        200.0
+gen4x4_4      Backtracking      100%   0.002 +- 0.000        35.0                          
+gen4x4_4      GA                100%   0.005 +- 0.001                      0.0         50.0
+gen4x4_4      MA                100%   0.017 +- 0.003                      0.0        200.0
+gen4x4_5      Backtracking      100%   0.001 +- 0.000        17.0                          
+gen4x4_5      GA                100%   0.005 +- 0.001                      0.0         50.0
+gen4x4_5      MA                100%   0.016 +- 0.003                      0.0        200.0
+gen5x5_1      Backtracking      100%   0.004 +- 0.001        36.0                          
+gen5x5_1      GA                100%   0.008 +- 0.001                      0.0         50.0
+gen5x5_1      MA                100%   0.025 +- 0.003                      0.0        200.0
+gen5x5_2      Backtracking      100%   0.004 +- 0.000        28.0                          
+gen5x5_2      GA                100%   0.007 +- 0.001                      0.0         50.0
+gen5x5_2      MA                100%   0.025 +- 0.003                      0.0        200.0
+gen5x5_3      Backtracking      100%   0.008 +- 0.001        53.0                          
+gen5x5_3      GA                100%   0.009 +- 0.002                      0.0         50.0
+gen5x5_3      MA                100%   0.026 +- 0.003                      0.0        200.0
+gen5x5_4      Backtracking      100%   0.004 +- 0.001        39.0                          
+gen5x5_4      GA                100%   0.009 +- 0.001                      0.0         50.0
+gen5x5_4      MA                100%   0.027 +- 0.005                      0.0        200.0
+gen5x5_5      Backtracking      100%   0.004 +- 0.001        36.0                          
+gen5x5_5      GA                100%   0.007 +- 0.001                      0.0         50.0
+gen5x5_5      MA                100%   0.024 +- 0.003                      0.0        200.0
+gen6x6_1      Backtracking      100%   0.023 +- 0.003        96.0                          
+gen6x6_1      GA                100%   0.020 +- 0.003                      0.0         50.0
+gen6x6_1      MA                100%   0.047 +- 0.006                      0.0        200.0
+gen6x6_2      Backtracking      100%   0.029 +- 0.004       123.0                          
+gen6x6_2      GA                100%   0.017 +- 0.003                      0.0         50.0
+gen6x6_2      MA                100%   0.047 +- 0.005                      0.0        200.0
+gen6x6_3      Backtracking      100%   0.010 +- 0.002        39.0                          
+gen6x6_3      GA                100%   0.016 +- 0.002                      0.0         50.0
+gen6x6_3      MA                100%   0.040 +- 0.005                      0.0        200.0
+gen6x6_4      Backtracking      100%   0.014 +- 0.002        65.0                          
+gen6x6_4      GA                100%   0.016 +- 0.004                      0.0         50.0
+gen6x6_4      MA                100%   0.042 +- 0.006                      0.0        200.0
+gen6x6_5      Backtracking      100%   0.012 +- 0.002        54.0                          
+gen6x6_5      GA                100%   0.017 +- 0.004                      0.0         50.0
+gen6x6_5      MA                100%   0.043 +- 0.005                      0.0        200.0
+gen7x7_1      Backtracking      100%   0.051 +- 0.006       126.0                          
+gen7x7_1      GA                100%   0.029 +- 0.004                      0.0         50.0
+gen7x7_1      MA                100%   0.065 +- 0.008                      0.0        200.0
+gen7x7_2      Backtracking      100%   0.038 +- 0.004       127.0                          
+gen7x7_2      GA                100%   0.158 +- 0.173                     17.3        902.0
+gen7x7_2      MA                100%   0.175 +- 0.013                      1.0       4378.6
+gen7x7_3      Backtracking      100%   0.060 +- 0.006       153.0                          
+gen7x7_3      GA                100%   0.023 +- 0.002                      0.0         50.0
+gen7x7_3      MA                100%   0.052 +- 0.005                      0.0        200.0
+gen7x7_4      Backtracking      100%   0.017 +- 0.002        52.0                          
+gen7x7_4      GA                100%   0.018 +- 0.002                      0.0         50.0
+gen7x7_4      MA                100%   0.048 +- 0.005                      0.0        200.0
+gen7x7_5      Backtracking      100%   0.020 +- 0.003        59.0                          
+gen7x7_5      GA                100%   0.024 +- 0.002                      0.0         50.0
+gen7x7_5      MA                100%   0.057 +- 0.007                      0.0        200.0
+gen8x8_1      Backtracking      100%   0.273 +- 0.017       472.0                          
+gen8x8_1      GA                100% 10.050 +- 11.275                   1351.8      65818.1
+gen8x8_1      MA                100%   5.035 +- 1.875                      7.0     353399.5
+gen8x8_2      Backtracking      100%   0.060 +- 0.007       107.0                          
+gen8x8_2      GA                100%   0.057 +- 0.007                      0.0         50.0
+gen8x8_2      MA                100%   0.092 +- 0.009                      0.0        200.0
+gen8x8_3      Backtracking      100%   0.067 +- 0.007       125.0                          
+gen8x8_3      GA                100%   0.056 +- 0.006                      0.0         50.0
+gen8x8_3      MA                100%   0.095 +- 0.009                      0.0        200.0
+gen8x8_4      Backtracking      100%   0.045 +- 0.005        86.0                          
+gen8x8_4      GA                100%   0.034 +- 0.004                      0.0         50.0
+gen8x8_4      MA                100%   0.073 +- 0.009                      0.0        200.0
+gen8x8_5      Backtracking      100%   0.083 +- 0.009       159.0                          
+gen8x8_5      GA                100%   0.537 +- 0.398                     67.4       3306.9
+gen8x8_5      MA                100%   2.170 +- 0.186                      2.9     141071.2
+gen9x9_1      Backtracking      100%   1.181 +- 0.043      1584.0                          
+gen9x9_1      GA                  3%  59.059 +- 5.178                   5840.5     283668.9
+gen9x9_1      MA                 70% 42.287 +- 17.837                     36.5    2217329.9
+gen9x9_2      Backtracking        0%  60.000 +- 0.000    140629.0                          
+gen9x9_2      GA                  3%  58.763 +- 6.794                  12298.8     596754.0
+gen9x9_2      MA                 97% 21.646 +- 16.513                     35.4    2677610.3
+gen9x9_3      Backtracking      100%   2.616 +- 0.084      6687.0                          
+gen9x9_3      GA                 63% 33.070 +- 23.705                   6973.2     338690.2
+gen9x9_3      MA                100%   7.882 +- 4.499                     16.0     958765.6
+gen9x9_4      Backtracking      100%   0.091 +- 0.009       229.0                          
+gen9x9_4      GA                100%   0.031 +- 0.005                      0.0         50.0
+gen9x9_4      MA                100%   0.061 +- 0.008                      0.0        200.0
+gen9x9_5      Backtracking      100%   0.505 +- 0.031      1102.0                          
+gen9x9_5      GA                100%   0.044 +- 0.007                      0.0         50.0
+gen9x9_5      MA                100%   0.072 +- 0.010                      0.0        200.0
+
+Results written to C:\Users\Asus\Desktop\Gui kenken\kenken-solver\results

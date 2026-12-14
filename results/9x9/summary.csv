@@ -1,0 +1,19 @@
+puzzle,source,n,algorithm,runs,success_rate,mean_seconds,std_seconds,mean_nodes,std_nodes,mean_generations,std_generations,mean_evaluations,std_evaluations,failed_runs,failed_mean_best_cost
+kenken9,own file,9,Backtracking,30,1.0,4.3341,0.2701,12272.0,0.0,,,,,0,
+kenken9,own file,9,GA,30,0.9,26.4626,21.8393,,,7353.5,6083.9,357308.1,295592.7,3,2.67
+kenken9,own file,9,MA,30,1.0,3.357,1.3459,,,10.4,5.8,505041.7,206227.9,0,
+gen9x9_1,generated,9,Backtracking,30,1.0,0.4775,0.0239,1584.0,0.0,,,,,0,
+gen9x9_1,generated,9,GA,30,0.4,50.0789,14.8316,,,15420.8,4574.2,748885.1,222159.3,18,3.28
+gen9x9_1,generated,9,MA,30,1.0,18.3525,14.7517,,,55.0,44.9,3283789.2,2618039.8,0,
+gen9x9_2,generated,9,Backtracking,30,1.0,54.75,0.92,205442.0,0.0,,,,,0,
+gen9x9_2,generated,9,GA,30,0.1667,56.9598,9.066,,,17725.8,2881.8,860061.8,139800.2,25,4.76
+gen9x9_2,generated,9,MA,30,1.0,15.1542,11.333,,,35.6,29.0,2683862.0,2067575.7,0,
+gen9x9_3,generated,9,Backtracking,30,1.0,1.8304,0.1153,6687.0,0.0,,,,,0,
+gen9x9_3,generated,9,GA,30,0.7333,28.0347,23.3762,,,8433.6,6996.3,409629.4,339836.5,8,3.0
+gen9x9_3,generated,9,MA,30,1.0,5.7496,3.2505,,,16.0,10.3,958765.6,543334.2,0,
+gen9x9_4,generated,9,Backtracking,30,1.0,0.0663,0.0096,229.0,0.0,,,,,0,
+gen9x9_4,generated,9,GA,30,1.0,0.0214,0.0034,,,0.0,0.0,50.0,0.0,0,
+gen9x9_4,generated,9,MA,30,1.0,0.0395,0.0038,,,0.0,0.0,200.0,0.0,0,
+gen9x9_5,generated,9,Backtracking,30,1.0,0.3671,0.0321,1102.0,0.0,,,,,0,
+gen9x9_5,generated,9,GA,30,1.0,0.0359,0.0079,,,0.0,0.0,50.0,0.0,0,
+gen9x9_5,generated,9,MA,30,1.0,0.0584,0.004,,,0.0,0.0,200.0,0.0,0,

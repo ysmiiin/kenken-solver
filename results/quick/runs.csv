@@ -1,0 +1,100 @@
+puzzle,source,n,algorithm,seed,solved,seconds,nodes,generations,evaluations,best_cost,restarts
+kenken3,demo [19],3,Backtracking,0,True,0.0002,10,,,,
+kenken3,demo [19],3,Backtracking,1,True,0.0002,10,,,,
+kenken3,demo [19],3,Backtracking,2,True,0.0002,10,,,,
+kenken3,demo [19],3,GA,0,True,0.0027,,0,50,0,0
+kenken3,demo [19],3,GA,1,True,0.0019,,0,50,0,0
+kenken3,demo [19],3,GA,2,True,0.0045,,0,50,0,0
+kenken3,demo [19],3,MA,0,True,0.0056,,0,200,0,0
+kenken3,demo [19],3,MA,1,True,0.0054,,0,200,0,0
+kenken3,demo [19],3,MA,2,True,0.0051,,0,200,0,0
+kenken4a,demo [19],4,Backtracking,0,True,0.001,28,,,,
+kenken4a,demo [19],4,Backtracking,1,True,0.001,28,,,,
+kenken4a,demo [19],4,Backtracking,2,True,0.001,28,,,,
+kenken4a,demo [19],4,GA,0,True,0.0029,,0,50,0,0
+kenken4a,demo [19],4,GA,2,True,0.0025,,0,50,0,0
+kenken4a,demo [19],4,GA,1,True,0.003,,0,50,0,0
+kenken4a,demo [19],4,MA,0,True,0.0082,,0,200,0,0
+kenken4a,demo [19],4,MA,1,True,0.0103,,0,200,0,0
+kenken4b,demo [19],4,Backtracking,0,True,0.0009,24,,,,
+kenken4b,demo [19],4,Backtracking,1,True,0.0009,24,,,,
+kenken4b,demo [19],4,Backtracking,2,True,0.0009,24,,,,
+kenken4b,demo [19],4,GA,0,True,0.0027,,0,50,0,0
+kenken4a,demo [19],4,MA,2,True,0.0089,,0,200,0,0
+kenken4b,demo [19],4,GA,1,True,0.0026,,0,50,0,0
+kenken4b,demo [19],4,GA,2,True,0.0027,,0,50,0,0
+kenken5,demo [19],5,Backtracking,0,True,0.0023,39,,,,
+kenken4b,demo [19],4,MA,1,True,0.0081,,0,200,0,0
+kenken4b,demo [19],4,MA,0,True,0.0114,,0,200,0,0
+kenken4b,demo [19],4,MA,2,True,0.0101,,0,200,0,0
+kenken5,demo [19],5,Backtracking,2,True,0.0034,39,,,,
+kenken5,demo [19],5,Backtracking,1,True,0.0044,39,,,,
+kenken5,demo [19],5,GA,1,True,0.0194,,2,146,0,0
+kenken5,demo [19],5,GA,0,True,0.0272,,4,242,0,0
+kenken5,demo [19],5,GA,2,True,0.0331,,4,242,0,0
+kenken6,demo [19],6,Backtracking,0,True,0.0116,78,,,,
+kenken6,demo [19],6,Backtracking,1,True,0.0091,78,,,,
+kenken6,demo [19],6,Backtracking,2,True,0.0091,78,,,,
+kenken6,demo [19],6,GA,0,True,0.0118,,0,50,0,0
+kenken6,demo [19],6,GA,1,True,0.0096,,0,50,0,0
+kenken6,demo [19],6,GA,2,True,0.0088,,0,50,0,0
+kenken6,demo [19],6,MA,0,True,0.0213,,0,200,0,0
+kenken6,demo [19],6,MA,2,True,0.026,,0,200,0,0
+kenken6,demo [19],6,MA,1,True,0.0304,,0,200,0,0
+kenken7,demo [19],7,Backtracking,0,True,0.032,142,,,,
+kenken5,demo [19],5,MA,0,True,0.0884,,1,5997,0,0
+kenken5,demo [19],5,MA,1,True,0.0832,,1,5667,0,0
+kenken5,demo [19],5,MA,2,True,0.0778,,1,6105,0,0
+kenken7,demo [19],7,Backtracking,2,True,0.0383,142,,,,
+kenken7,demo [19],7,Backtracking,1,True,0.048,142,,,,
+kenken8,own file,8,Backtracking,0,True,0.0603,159,,,,
+kenken8,own file,8,Backtracking,2,True,0.0619,159,,,,
+kenken8,own file,8,Backtracking,1,True,0.0651,159,,,,
+kenken8,own file,8,GA,0,True,0.2012,,30,1490,0,0
+kenken8,own file,8,GA,1,True,0.204,,28,1394,0,0
+kenken8,own file,8,GA,2,True,0.2485,,39,1922,0,0
+kenken7,demo [19],7,GA,1,True,0.5477,,100,4850,0,0
+kenken9,own file,9,GA,2,True,0.8222,,84,4082,0,0
+kenken8,own file,8,MA,1,True,1.6163,,2,121726,0,0
+gen3x3_1,generated,3,Backtracking,0,True,0.0003,10,,,,
+gen3x3_1,generated,3,Backtracking,1,True,0.0003,10,,,,
+gen3x3_1,generated,3,Backtracking,2,True,0.0003,10,,,,
+gen3x3_1,generated,3,GA,0,True,0.0025,,0,50,0,0
+gen3x3_1,generated,3,GA,1,True,0.0029,,0,50,0,0
+gen3x3_1,generated,3,GA,2,True,0.0028,,0,50,0,0
+gen3x3_1,generated,3,MA,0,True,0.0095,,0,200,0,0
+gen3x3_1,generated,3,MA,1,True,0.0095,,0,200,0,0
+gen3x3_1,generated,3,MA,2,True,0.0094,,0,200,0,0
+gen4x4_1,generated,4,Backtracking,0,True,0.0013,17,,,,
+gen4x4_1,generated,4,Backtracking,1,True,0.0011,17,,,,
+gen4x4_1,generated,4,Backtracking,2,True,0.0011,17,,,,
+gen4x4_1,generated,4,GA,0,True,0.0047,,0,50,0,0
+gen4x4_1,generated,4,GA,1,True,0.0046,,0,50,0,0
+gen4x4_1,generated,4,GA,2,True,0.0045,,0,50,0,0
+gen4x4_1,generated,4,MA,0,True,0.0124,,0,200,0,0
+gen4x4_1,generated,4,MA,1,True,0.0118,,0,200,0,0
+gen4x4_1,generated,4,MA,2,True,0.0118,,0,200,0,0
+gen5x5_1,generated,5,Backtracking,0,True,0.003,36,,,,
+gen5x5_1,generated,5,Backtracking,1,True,0.003,36,,,,
+gen5x5_1,generated,5,Backtracking,2,True,0.003,36,,,,
+gen5x5_1,generated,5,GA,0,True,0.0062,,0,50,0,0
+gen5x5_1,generated,5,GA,1,True,0.0063,,0,50,0,0
+gen5x5_1,generated,5,GA,2,True,0.0061,,0,50,0,0
+gen5x5_1,generated,5,MA,0,True,0.0185,,0,200,0,0
+gen5x5_1,generated,5,MA,1,True,0.0187,,0,200,0,0
+gen5x5_1,generated,5,MA,2,True,0.0185,,0,200,0,0
+kenken8,own file,8,MA,0,True,1.8895,,3,142288,0,0
+kenken7,demo [19],7,MA,1,True,1.9178,,3,169186,0,0
+kenken8,own file,8,MA,2,True,1.9343,,3,140558,0,0
+kenken7,demo [19],7,MA,0,True,2.0782,,3,173967,0,0
+kenken7,demo [19],7,MA,2,True,2.4257,,5,212633,0,0
+kenken7,demo [19],7,GA,0,True,2.8562,,533,26034,0,8
+kenken7,demo [19],7,GA,2,True,2.9487,,566,27568,0,7
+kenken9,own file,9,MA,0,True,4.6614,,8,394092,0,0
+kenken9,own file,9,MA,2,True,4.1399,,6,369530,0,0
+kenken9,own file,9,MA,1,True,4.8909,,9,423182,0,0
+kenken9,own file,9,Backtracking,0,True,6.1083,12272,,,,
+kenken9,own file,9,Backtracking,2,True,6.1372,12272,,,,
+kenken9,own file,9,Backtracking,1,True,6.1964,12272,,,,
+kenken9,own file,9,GA,0,False,10.0012,,2260,109780,4,25
+kenken9,own file,9,GA,1,False,10.0005,,2304,112042,5,28
