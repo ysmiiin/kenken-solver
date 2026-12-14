@@ -1,0 +1,42 @@
+PASS  mean of 1, 2, 3
+PASS  standard deviation of 2, 4, 4, 4, 5, 5, 7, 9
+PASS  standard deviation of one value
+PASS  summary: success rate
+PASS  summary: mean evaluations
+PASS  summary: no nodes for the GA
+PASS  summary: best cost of the failed run
+Making the generated puzzles ...
+6 puzzles, 30 runs per algorithm each
+  50 of 540 runs done
+  100 of 540 runs done
+  150 of 540 runs done
+  200 of 540 runs done
+  250 of 540 runs done
+  300 of 540 runs done
+  350 of 540 runs done
+  400 of 540 runs done
+  450 of 540 runs done
+  500 of 540 runs done
+  540 of 540 runs done
+
+puzzle        algorithm      success         time (s)       nodes  generations  evaluations
+kenken9       Backtracking      100%   4.334 +- 0.270     12272.0                          
+kenken9       GA                 90% 26.463 +- 21.839                   7353.5     357308.1
+kenken9       MA                100%   3.357 +- 1.346                     10.4     505041.7
+gen9x9_1      Backtracking      100%   0.477 +- 0.024      1584.0                          
+gen9x9_1      GA                 40% 50.079 +- 14.832                  15420.8     748885.1
+gen9x9_1      MA                100% 18.352 +- 14.752                     55.0    3283789.2
+gen9x9_2      Backtracking      100%  54.750 +- 0.920    205442.0                          
+gen9x9_2      GA                 17%  56.960 +- 9.066                  17725.8     860061.8
+gen9x9_2      MA                100% 15.154 +- 11.333                     35.6    2683862.0
+gen9x9_3      Backtracking      100%   1.830 +- 0.115      6687.0                          
+gen9x9_3      GA                 73% 28.035 +- 23.376                   8433.6     409629.4
+gen9x9_3      MA                100%   5.750 +- 3.251                     16.0     958765.6
+gen9x9_4      Backtracking      100%   0.066 +- 0.010       229.0                          
+gen9x9_4      GA                100%   0.021 +- 0.003                      0.0         50.0
+gen9x9_4      MA                100%   0.040 +- 0.004                      0.0        200.0
+gen9x9_5      Backtracking      100%   0.367 +- 0.032      1102.0                          
+gen9x9_5      GA                100%   0.036 +- 0.008                      0.0         50.0
+gen9x9_5      MA                100%   0.058 +- 0.004                      0.0        200.0
+
+Results written to C:\Users\Asus\Desktop\Gui kenken\kenken-solver\results\9x9
